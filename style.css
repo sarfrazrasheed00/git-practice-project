@@ -46,7 +46,8 @@ body {
     justify-content: center;
     align-items: center;
     text-align: center;
-    background-color: #e2e8f0;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: white;
     padding: 40px 20px;
 }
 
