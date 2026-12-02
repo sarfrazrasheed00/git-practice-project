@@ -6,4 +6,12 @@ $(document).ready(function () {
 
     });
 
+    $("#contactForm").on("submit", function (event) {
+        event.preventDefault();
+
+        alert("Thank you for contacting us!");
+
+        this.reset();
+    });
+
 });
