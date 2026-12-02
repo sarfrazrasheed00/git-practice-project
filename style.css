@@ -74,6 +74,33 @@ button:hover {
     background-color: #1d4ed8;
 }
 
+.contact-section {
+    padding: 70px 20px;
+    text-align: center;
+    background-color: #f1f5f9;
+}
+
+#contactForm {
+    max-width: 500px;
+    margin: 25px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#contactForm input,
+#contactForm textarea {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-family: inherit;
+}
+
+#contactForm textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
 .about {
     padding: 70px 20px;
     text-align: center;
