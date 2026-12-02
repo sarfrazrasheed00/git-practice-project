@@ -100,12 +100,12 @@ footer {
 }
 
 .nav-links .nav-cta {
-    background-color: #2563eb;
+    background-color: #16a34a;
     padding: 10px 18px;
     border-radius: 6px;
 }
 
 .nav-links .nav-cta:hover {
-    background-color: #1d4ed8;
+    background-color: #15803d;
     color: white;
 }
