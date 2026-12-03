@@ -15,7 +15,12 @@ $(document).ready(function () {
     });
 
     $(".service-btn").on("click", function () {
-        alert("Thank you for your interest!");
+        const serviceName = $(this)
+            .closest(".service-card")
+            .find("h3")
+            .text();
+
+        alert("Thank you for your interest in " + serviceName + "!");
     });
 
 });
