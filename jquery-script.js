@@ -14,4 +14,8 @@ $(document).ready(function () {
         this.reset();
     });
 
+    $(".service-btn").on("click", function () {
+        alert("Thank you for your interest!");
+    });
+
 });
