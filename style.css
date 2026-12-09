@@ -52,8 +52,9 @@ body {
 }
 
 .hero h1 {
-    font-size: 48px;
-    margin-bottom: 20px;
+    font-size: 56px;
+    margin-bottom: 25px;
+    color: #38bdf8;
 }
 
 .hero p {
