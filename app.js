@@ -1,8 +1,8 @@
 const getStartedBtn = document.getElementById("getStarted");
 
-getStartedBtn.addEventListener("click", function () {
-    alert("Welcome to TechNova!");
-});
+document.getElementById("getStarted").onclick = function () {
+    alert("Explore our premium services!");
+};
 
 document.getElementById("year").textContent =
     new Date().getFullYear();
