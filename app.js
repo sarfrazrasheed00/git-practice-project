@@ -1,7 +1,9 @@
 const getStartedBtn = document.getElementById("getStarted");
 
 document.getElementById("getStarted").onclick = function () {
-    alert("Explore our premium services!");
+    document.getElementById("services").scrollIntoView({
+        behavior: "smooth"
+    });
 };
 
 document.getElementById("year").textContent =
